@@ -1,0 +1,17 @@
+{
+  "tag": "2.4.2-build.1",
+  "base": "v2.4.2",
+  "digest": "32ee3f4dde83c1da9d4fb52e8e22aff63fbf2c9d4c58fed587481c32e2429170",
+  "seen": {
+    "101": "f1e751e60ddf66d048d112f1ec590d445c1e0a46"
+  },
+  "left_out": {},
+  "fixes": {
+    "101": {
+      "title": "Shorten: leave the code of /run and /script lines alone",
+      "commit": "f1e751e60ddf66d048d112f1ec590d445c1e0a46",
+      "status": ""
+    }
+  },
+  "finished": {}
+}
